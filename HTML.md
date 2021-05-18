@@ -25,7 +25,7 @@ web标准构成（结构structure、表现presentation、行为behavior）对应
 div和span是盒子没有语义，用来布局<br />
 `<div></div>`大盒子，独占一行<br />
 `<span></span>`跨距 一行多个 <br />
-###图像标签
-<img src="图像url" />是单标签
-####图像标签的属性
+### 图像标签
+`<img src="图像url" />`是单标签
+#### 图像标签的属性
 ![](D:\文件\github文件)
