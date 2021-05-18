@@ -31,7 +31,7 @@ div和span是盒子没有语义，用来布局<br />
 alt和title属性<br />
 `![avatar](D:\文件\github文件\0.png)`这一行显示不出来，害<br />
 alt是图片显示不出来的时候显示的文字<br />
-title是鼠标放到图片上显示的文字
+title是鼠标放到图片上显示的文字<br />
 `<img src="img.jpg" alt="我是宵夜" title="我是宵夜"/>`<br />
 width,height,border是设置图像的宽高和边框粗细<br />
 `<img src="img.jpg" alt="我是宵夜" height="500"/>`改变宽或者高会等比例缩放，改一个就行<br />
