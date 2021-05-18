@@ -28,4 +28,4 @@ div和span是盒子没有语义，用来布局<br />
 ### 图像标签
 `<img src="图像url" />`是单标签
 #### 图像标签的属性
-![](D:\文件\github文件\0.png)
+![avatar](D:\文件\github文件\0.png)
