@@ -6,7 +6,8 @@ web标准构成（结构structure、表现presentation、行为behavior）对应
 ### 书写规范
 大部分是双标签，开头一个结尾一个，少数（例如`<br />`）是单标签
 ```<html>
-   <head></head>
+<html>
+   <head>头部</head>头部
    <body></body>
 </html>
 ```
