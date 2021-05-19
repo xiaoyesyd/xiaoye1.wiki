@@ -5,11 +5,20 @@
 ### [综合案例](#综合案例)
 ### [查阅文档](#查阅文档)
 ## 表格标签
-![](https://github.com/xiaoyesyd/xiaoye1/blob/main/markdown%20photos/%E8%A1%A8%E6%A0%BC%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95.jpg?raw=true)
+![](https://github.com/xiaoyesyd/xiaoye1/blob/main/markdown%20photos/%E8%A1%A8%E6%A0%BC%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95.jpg?raw=true)<br>
 table表格tr行td单元格
 #### 表头单元格th
 会加粗居中显示
 ### 表格属性
+![](https://github.com/xiaoyesyd/xiaoye1/blob/main/markdown%20photos/%E8%A1%A8%E6%A0%BC%E5%B1%9E%E6%80%A7.jpg?raw=true)<br>
+### 表格结构标签
+把表格分为头部`<thead>`和主体`<tbody>`<br>
+### 合并单元格
+#### 合并单元格的方式
+1. 跨行rowspan（目标单元格最上一个）
+2. 跨列colspan（目标单元格最左一个）
+合并代码`<td colspan="2"></td>`<br>
+合并以后把除了目标单元格以外的被合并的单元格删除掉（被盖住了）<br>
 
 ## 列表标签
 ## 表单标签
