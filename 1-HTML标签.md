@@ -43,4 +43,4 @@ width,height,border是设置图像的宽高和边框粗细<br />
 1. 本地的，从盘符开始 用反斜杠\
 2. 网络的，把网上图片右键复制地址，"粘贴进来就行" 
 ## 超链接标签
-![](https://github.com/xiaoyesyd/xiaoye1/markdown photos/超链接.jpg)
+![](https://github.com/xiaoyesyd/xiaoye1/main/markdown photos/超链接.jpg)
