@@ -5,6 +5,7 @@
 #### [4综合案例](#综合案例)
 #### [5查阅文档](#查阅文档)
 ## 表格标签
+用来展示数据<br>
 ![](https://github.com/xiaoyesyd/xiaoye1/blob/main/markdown%20photos/%E8%A1%A8%E6%A0%BC%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95.jpg?raw=true)<br>
 table表格tr行td单元格
 #### 表头单元格th
@@ -19,8 +20,9 @@ table表格tr行td单元格
 2. 跨列colspan（目标单元格最左一个）
 合并代码`<td colspan="2"></td>`<br>
 合并以后把除了目标单元格以外的被合并的单元格删除掉（被盖住了）<br>
-
 ## 列表标签
+用来布局的<br>
+
 ## 表单标签
 ## 综合案例
 ## 查阅文档
