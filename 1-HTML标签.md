@@ -42,5 +42,20 @@ width,height,border是设置图像的宽高和边框粗细<br />
 ### 绝对路径
 1. 本地的，从盘符开始 用反斜杠\
 2. 网络的，把网上图片右键复制地址，"粘贴进来就行" 
-## 超链接标签
+## 超链接标签`<a></a>`
+### 外部链接
+`<a herf="目标链接" target="_self或_biank">文本或图片<a>`<br />
 ![](https://github.com/xiaoyesyd/xiaoye1/blob/main/markdown%20photos/%E8%B6%85%E9%93%BE%E6%8E%A5.jpg?raw=true)
+### 内部链接
+内部链接不需要加http啥的，直接`target="xxx.html"(同级)`<br />
+### 空连接
+`herf="#"`是空链接<br />
+### 下载链接
+地址链接的是文件exe或者zip等压缩包`<a targ="img.zip">下载文件</a>`<br />
+### 网页元素链接
+文本图像表格音视频等，当成文字放在`<a></a>`里就可以
+`<a herf="目标链接"><img src="img.jpg"/></a>`<br />
+### 锚点链接
+快速定位到某个位置`<a herf="#随便起个名"></a>`<br />
+之后在要定位到的标题上`<h3 id="随便起个名">标题<h3>`
+
