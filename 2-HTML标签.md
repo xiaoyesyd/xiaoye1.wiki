@@ -58,6 +58,25 @@ table表格tr行td单元格
 ```
 ### 表单控件（元素）
 1. #### input输入
+`<input type="text或者其他">`是单标签<br>
+```<html>
+<form>
+用户名：<input type="text" value="请输入用户名">
+密码：<input type="password">
+</form>
+```
+![](https://github.com/xiaoyesyd/xiaoye1/blob/main/markdown%20photos/%E8%A1%A8%E5%8D%95%E6%A0%87%E7%AD%BEinput%E7%9A%84type%E5%B1%9E%E6%80%A7.jpg?raw=true)<br>
+#### 单选radio
+```<html>
+<form>
+性别：男<input type="radio" name="sex"> 女<input type="radio" name="sex">
+</form>
+```
+单选的每个选项的name要一样才能单选<br>
+多选（复选框）把radio换成checkbox就行<br>
+单选和复选的各个选项要有相同的name值
+checked:打开页面时默认选中，单选和复选`<... checked="checked">`<br>
+<b>maxlength</b>最大输入长度，引号里写几就只能输入几位
 2. #### select下拉
 3. #### textarea文本域
 ## 综合案例
