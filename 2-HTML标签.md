@@ -83,9 +83,24 @@ file: 上传文件<br>
 `<label>`单选框太小，点击单选框旁边的文字也可以选中（label标签可以绑定一个表单元素，点击该元素时浏览器会自动把光标转到或选择对应的表单元素上）<br>
 ```<html>
 <label for="sex">男</label>
-<input type="radio" name="sex" **id="sex"** />
+<input type="radio" name="sex" id="sex" />
 ```
+for和id要一样<br>
 2. #### select下拉
+```<html>
+<select>
+ <option>选项1</option>
+ <option selected="selected">选项2</option>
+ <option>选项3</option>
+</select>
+```
+选项2默认选中（类似checked）好像可以直接写selected?checked也是<br>
 3. #### textarea文本域
+用于留言板，评论，自我介绍什么的多行文本<br>
+```<html>
+<textarea row="3" cols="50">文字从这里开始写，不然会有空格，这里是默认显示的文字，row是显示5行，不是限制5行
+</teaxarea>
+```
+
 ## 综合案例
 ## 查阅文档
