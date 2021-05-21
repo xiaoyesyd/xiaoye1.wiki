@@ -43,6 +43,17 @@ h1选择器 {color属性：red值；font-size：25px；}<br>
 }
 ```
 ## css字体属性
+字体一般给body标签`<body>{font-family: ...字体}`
+```<html>
+h2 {
+font-family: '微软雅黑/Microsoft YaHei', Arial, ...
+```
+多个单词的字体就用单引号括起来，字体使用顺序优先。<br>
+#### 字体大小
+谷歌浏览器默认16px，可以给body标签指定字体大小（body标签是选择器，上面也是）<br>
+#### 字体粗细
+`font-weight: bold;`等价于`font-weight: 700`都是加粗(400正常)<br>
+
 ## css文本属性
 ## css的引入方式
 ## chrome调试工具
