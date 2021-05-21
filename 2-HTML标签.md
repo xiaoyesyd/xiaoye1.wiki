@@ -77,6 +77,14 @@ table表格tr行td单元格
 单选和复选的各个选项要有相同的name值
 checked:打开页面时默认选中，单选和复选`<... checked="checked">`<br>
 maxlength:最大输入长度，引号里写几就只能输入几位<br>
+`<input typr="submit" value="这里写什么就显示什么">`submit提交;还有reset重置,同上。<br>
+button:普通按钮（搭配JavaScript使用）获取验证码什么的<br>
+file: 上传文件<br>
+`<label>`单选框太小，点击单选框旁边的文字也可以选中（label标签可以绑定一个表单元素，点击该元素时浏览器会自动把光标转到或选择对应的表单元素上）<br>
+```<html>
+<label for="sex">男</label>
+<input type="radio" name="sex" **id="sex"** />
+```
 2. #### select下拉
 3. #### textarea文本域
 ## 综合案例
