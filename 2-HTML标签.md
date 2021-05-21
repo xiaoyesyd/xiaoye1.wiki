@@ -57,7 +57,7 @@ table表格tr行td单元格
 </form>
 ```
 ### 表单控件（元素）
-1. #### input输入
+#### input输入
 `<input type="text或者其他">`是单标签<br>
 ```<html>
 <form>
@@ -86,7 +86,7 @@ file: 上传文件<br>
 <input type="radio" name="sex" id="sex" />
 ```
 for和id要一样<br>
-2. #### select下拉
+#### select下拉
 ```<html>
 <select>
  <option>选项1</option>
@@ -95,7 +95,7 @@ for和id要一样<br>
 </select>
 ```
 选项2默认选中（类似checked）好像可以直接写selected?checked也是<br>
-3. #### textarea文本域
+#### textarea文本域
 用于留言板，评论，自我介绍什么的多行文本<br>
 ```<html>
 <textarea row="3" cols="50">文字从这里开始写，不然会有空格，这里是默认显示的文字，row是显示5行，不是限制5行
