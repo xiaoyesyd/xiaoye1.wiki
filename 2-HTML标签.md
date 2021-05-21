@@ -77,7 +77,7 @@ table表格tr行td单元格
 单选和复选的各个选项要有相同的name值
 checked:打开页面时默认选中，单选和复选`<... checked="checked">`<br>
 <b>maxlength</b>最大输入长度，引号里写几就只能输入几位
-2. #### select下拉
-3. #### textarea文本域
+2.#### select下拉
+3.#### textarea文本域
 ## 综合案例
 ## 查阅文档
