@@ -55,5 +55,26 @@ font-family: '微软雅黑/Microsoft YaHei', Arial, ...
 `font-weight: bold;`等价于`font-weight: 700`都是加粗(400正常)<br>
 
 ## css文本属性
+#### 文本颜色color
+* 预定义 red，green，pink...
+* 十六进制 #FF0000,# FF6600,#29D794(用的多)
+* RGB代码 rgb(255,0,0)或rgb(100%,0%,0%)
+#### 水平对齐text-align<br>
+```<html>
+div {
+   text-align: center居中（right，left）
+}在div盒子里面居中对齐
+```
+#### 装饰文本text-decoration
+`text-decoration: none，underline, overline(上划线),line-through删除线`none可以取消链接的下划线。
+#### 文本缩进text-indent
+text-indent: 20px<br>
+em是相对单位，一个em为当前文字大小<br>
+所以把20px改为2em就好。当前元素没有设置大小就会继承父元素的大小？
+#### 行间距line-height
+行间距包括上下间距和文本高度（单行文本）<br>
 ## css的引入方式
+### 1. 行内样式表（行内式）
+### 2. 内部样式表（嵌入式）
+### 3. 外部样式表（链接式）
 ## chrome调试工具
