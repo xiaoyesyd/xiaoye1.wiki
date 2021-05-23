@@ -122,4 +122,17 @@ padding-top/bottom/right/left
 从一个到四个值，分别表示(四个都)(上下 左右)(上 左右 下)(顺时针 上右下左)  
 如果盒子没有指定width/height属性，padding就不会撑开盒子  
 #### 外边距margin
-同padding
+同padding  
+外边距可以让块级盒子水平居中（设定了width和左右外边距都是auto）  
+要让行内元素对齐，在父标签添加text-align: center;  
+外边距合并  
+相邻（取大）和嵌套
+嵌套塌陷情况（原因是父盒子和子盒子上边框重叠了？解决方法：设置边框[可透明]或者padding隔开一点或者父标签添加overflow:hidden[不会让盒子变大]还没学的：浮动，固定，绝对定位）  
+#### 清除浏览器自带内外边距
+```<html>
+* {
+padding:0;
+margin:0;
+}
+```  
+行内元素尽量只设置左右边距
