@@ -142,4 +142,6 @@ border-radius：四个值（左上角开始顺时针）
 两个（\/对角）三个（自己试）  
 或者 border-top-left-radius：50%；  
 #### 盒子阴影 box-shadow
-![](https://github.com/xiaoyesyd/xiaoye1/blob/main/markdown%20photos/%E7%9B%92%E5%AD%90%E9%98%B4%E5%BD%B1.jpg?raw=true)
+![](https://github.com/xiaoyesyd/xiaoye1/blob/main/markdown%20photos/%E7%9B%92%E5%AD%90%E9%98%B4%E5%BD%B1.jpg?raw=true)  
+#### 文字阴影text-shadow：h-shadow v-shadow blur color;  
+
