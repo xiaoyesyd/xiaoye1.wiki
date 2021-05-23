@@ -82,6 +82,28 @@ html标签分为块元素（div），行内元素（span）<br>
 `background-image: none|url`
 优点是便于控制位置，用于logo或者大图片背景（还有精灵图？什么东西）
 #### 背景平铺
-background-repeat：repeat|no-repeat|repeat-x|repeat-y
+background-repeat：repeat|no-repeat|repeat-x|repeat-y  
+#### 背景图片的位置 background-position：x y
+方位名词：top，center，bottom|left，center，right  （只设置一个方位，另一个默认居中）
+精确位置 第一个是x坐标，第二个是y坐标，顺序定死  
+混合单位：顺序定死xy，比如background-position：20px center  
+#### 背景固定background-attachment：scroll滚|fixed固定
+可以做视差滚动  
+#### 背景属性复合写法
+`background:  transparent url repeat-y fixed top`  
+#### 背景颜色半透明 background-rgba(0,0,0,1)  
+最后一位alpha透明度在0~1取值
 ## CSS的三大特性
-## CSS的注释
+#### 层叠性
+如果有样式冲突，采用就近原则，哪个离结构近就用那个，只会层叠其中冲突的那一项。
+#### 继承性
+子标签继承父标签的文字颜色等相关样式，不会继承盒子高度之类的  
+行高的继承：font：12px/1.5(1.5是当前文字大小的1.5倍行高)  
+#### 优先级
+继承或*(0,0,0,0)标签选择器(0,0,0,1) 类/伪类选择器(0,0,1,0) id选择器(0,1,0,0) 行内样式style=""(1,0,0,0) !important （从低到高）  
+！important加到某一句样式后面，那一句就是最高级  
+#### 权重叠加
+复合选择器会权重叠加（权重不会进位）   
+标签 标签(0,0,0,2) 类 标签(0,0,1,1)
+# 盒子模型
+
