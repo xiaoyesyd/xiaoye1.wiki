@@ -108,6 +108,7 @@ background-repeat：repeat|no-repeat|repeat-x|repeat-y
 标签 标签(0,0,0,2) 类 标签(0,0,1,1)
 # 盒子模型
 组成：边框border内容content内边距padding外边距margin  
+用margin还是padding？【重点】
 ### 边框
 border粗细width样式style颜色color  
 style: solid实线dashed虚线dotted点线   
