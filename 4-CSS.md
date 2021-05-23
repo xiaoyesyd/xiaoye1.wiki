@@ -106,4 +106,9 @@ background-repeat：repeat|no-repeat|repeat-x|repeat-y
 复合选择器会权重叠加（权重不会进位）   
 标签 标签(0,0,0,2) 类 标签(0,0,1,1)
 # 盒子模型
-
+组成：边框border内容content内边距padding外边距margin  
+#### 边框
+border粗细width样式style颜色color  
+style: solid实线dashed虚线dotted点线   
+复合写法：border: 1px solid red; 没有顺序  
+边框拆开写法 border-top/bottom...
