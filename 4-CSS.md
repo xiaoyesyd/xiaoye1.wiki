@@ -76,5 +76,12 @@ html标签分为块元素（div），行内元素（span）<br>
 转换为行内块元素：display:inline-block; 
 截图悬浮上层的工具：snipaste   
 ## CSS的背景
+#### 背景颜色background-color
+默认情况下是background-color:transparent;透明  
+#### 背景图片background-image
+`background-image: none|url`
+优点是便于控制位置，用于logo或者大图片背景（还有精灵图？什么东西）
+#### 背景平铺
+background-repeat：repeat|no-repeat|repeat-x|repeat-y
 ## CSS的三大特性
 ## CSS的注释
