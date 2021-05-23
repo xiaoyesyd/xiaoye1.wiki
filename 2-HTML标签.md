@@ -23,6 +23,7 @@ table表格tr行td单元格
 ## 列表标签
 用来布局的(样式属性由css来设置)<br>
 ### 无序列表
+list-style: none;可以去掉小圆点
 ```<html>
 <ul>
   <li>苹果</li>
