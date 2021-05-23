@@ -4,6 +4,7 @@
 ### [4 CSS的背景](#CSS的背景)
 ### [5 CSS的三大特性](#CSS的三大特性)
 ### [6 CSS的注释](#CSS的注释)
+### [7盒子模型](#盒子模型)
 ## Emmet语法
 用缩写来提高编写html,css的速度，VScode已集成<br>
 #### 1.快速生成HTML标签
@@ -107,8 +108,18 @@ background-repeat：repeat|no-repeat|repeat-x|repeat-y
 标签 标签(0,0,0,2) 类 标签(0,0,1,1)
 # 盒子模型
 组成：边框border内容content内边距padding外边距margin  
-#### 边框
+### 边框
 border粗细width样式style颜色color  
 style: solid实线dashed虚线dotted点线   
 复合写法：border: 1px solid red; 没有顺序  
-边框拆开写法 border-top/bottom...
+边框拆开写法 border-top/bottom...  
+表格的细线边框：border-collapse：collpase；表示相邻的边框合并在一起  
+边框在盒子的外围加的  
+#### 内边距padding
+内边距也会影响盒子大小（撑大盒子）
+padding-top/bottom/right/left  
+复合写法：padding：5px 10px 15px 20px  
+从一个到四个值，分别表示(四个都)(上下 左右)(上 左右 下)(顺时针 上右下左)  
+如果盒子没有指定width/height属性，padding就不会撑开盒子  
+#### 外边距margin
+同padding
