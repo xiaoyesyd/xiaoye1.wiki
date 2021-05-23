@@ -136,4 +136,9 @@ padding:0;
 margin:0;
 }
 ```  
-行内元素尽量只设置左右边距
+行内元素尽量只设置左右边距  
+#### 圆角边框 border-radius：10px；
+border-radius：四个值（左上角开始顺时针）  
+两个（\/对角）三个（自己试）  
+或者 border-top-left-radius：50%；  
+#### 盒子阴影 box-shadow
