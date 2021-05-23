@@ -70,6 +70,11 @@ html标签分为块元素（div），行内元素（span）<br>
 #### 行内块元素
 * 一行多个，但是有空隙
 * 高度行高内外边距可以控制
+#### 元素显示模式转换
+转换为块元素：display:block；<br>
+转换为行内元素：display:inline;<br>
+转换为行内块元素：display:inline-block;<br>
+
 ## CSS的背景
 ## CSS的三大特性
 ## CSS的注释
