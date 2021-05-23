@@ -73,7 +73,8 @@ html标签分为块元素（div），行内元素（span）<br>
 #### 元素显示模式转换
 转换为块元素：display:block；  
 转换为行内元素：display:inline;  
-转换为行内块元素：display:inline-block;  
+转换为行内块元素：display:inline-block; 
+截图悬浮上层的工具：snipaste   
 ## CSS的背景
 ## CSS的三大特性
 ## CSS的注释
