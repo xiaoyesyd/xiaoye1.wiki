@@ -31,4 +31,18 @@ visibility: hidden;
   *zoom: 1;/*给ie6,7专用的*/
 }
 ```
+相当于在最后一个浮动元素后面加一个行内元素的盒子，相当于隔墙法升级版，调用就行
 * 父级添加双伪元素
+前后两个盒子
+```<html>
+.clearfix:before，.clearfix:after {
+content: "";
+display: table;
+}
+.clearfix:after {
+clear: both;
+}
+.clearfix {
+  *zoom: 1;
+}
+```
