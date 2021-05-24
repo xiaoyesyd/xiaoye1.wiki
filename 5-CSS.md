@@ -46,3 +46,5 @@ clear: both;
   *zoom: 1;
 }
 ```
+### ps切图
+cutterman切图插件
