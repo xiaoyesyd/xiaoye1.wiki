@@ -49,6 +49,7 @@ clear: both;
 ### ps切图
 cutterman切图插件
 ### 学成在线案例
+为什么：（218集）做footer的时候他自己跑到最底部去了（没有清除浮动）好像是在版心w那里设置了页面高度导致的（删掉以后就上来了），但是pink老师展示的时候也是有3000px的页面高度，他的就没有掉下去到最底部，神奇。
 #### css属性书写顺序  
 1.布局定位（display/position/float/clear/visibility/overflow）  
 2.自身属性（width/height/margin/padding/border/background）
