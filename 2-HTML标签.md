@@ -43,7 +43,7 @@ list-style: none;可以去掉小圆点
 ### 自定义列表
 ```<html>
 <dl>
-<dl>头</dl>
+<dt>头</dt>
 <dd>体</dd>
 </dl>
 ```
