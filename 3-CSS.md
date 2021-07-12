@@ -82,4 +82,5 @@ em是相对单位，一个em为当前文字大小<br>
 写到css文件中，引入html页面使用<br>
 css文件里面没有标签，只有样式。在html中`</head>`的上方用link标签引入css文件<br>
 `<link rel="stylesheet" herf="css文件地址">`<br>
-给图片居中的时候要在父标签调用文本居中，在img标签调用不行。
+给图片居中的时候要在父标签调用文本居中，在img标签调用不行。  
+清除无序列表小点：li { list-style：none }
