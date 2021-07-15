@@ -1,5 +1,4 @@
 # Welcome to the xiaoye1 wiki!
-#### 黑马程序员pink老师学习笔记
 web标准构成（结构structure、表现presentation、行为behavior）对应（html、css、JavaScript）
 ## HTML标签
 ### 书写规范
